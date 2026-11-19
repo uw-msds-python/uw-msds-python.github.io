@@ -110,20 +110,32 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
     * Homework 7 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052339))
     * Optional: Homework 5 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052673))
 
-### 11/19/26 - Debugging & Exceptions
-* Content / Video
+### 11/19/26 - Inheritance, Exceptions, & Debugging
+* Content (below) / Video
+    * [Exercise: Inheritance](<lectures/lecture08_inheritance.ipynb>)
+    * [Exercise: Exceptions](<lectures/lecture08_exceptions.ipynb>)
+    * [Debugging (group exercise)](<lectures/debugging/tax.py>)
+        * Exercise: [bmi.py](<lectures/debugging/bmi.py>)
+    * No need to submit exercises today (just attendence)!
 * Links
+    * [Python guide to inheritance](https://docs.python.org/3/tutorial/classes.html#inheritance)
+    * [Python guide to errors](https://docs.python.org/3/tutorial/errors.html)
+    * [Guide to pdb](https://docs.python.org/2/library/pdb.html)
 * Due
     * Homework 7 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052339))
     * Optional: Homework 5 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052673))
-* Assigned: Homework 8
+* Assigned
+    * Homework 8 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9085977))
 
 ### 11/26/26 - Thanksgiving Break
+*No homework is due!*
 
 ### 12/3/26 - Data Science with Python
 * Content / Video
 * Links
-* Due: Homework 8
+* Due
+    * Homework 8 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9085977))
+    * Optional: Homework 6 regrade ([submission link](tbd))
 * Assigned: Homework 9
 
 ### 12/10/26 - Types & Linting
