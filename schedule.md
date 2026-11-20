@@ -125,17 +125,17 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
     * Optional: Homework 5 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052673))
 * Assigned
     * Homework 8 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9085977))
-    * Optional: Homework 6 regrade ([submission link](tbd))
+    * Optional: Homework 6 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9096325))
 
 ### 11/26/26 - Thanksgiving Break
 *No homework is due!*
 
-### 12/3/26 - Data Science with Python
+### 12/3/26 - Debugging ctd / Data Science with Python
 * Content / Video
 * Links
 * Due
     * Homework 8 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9085977))
-    * Optional: Homework 6 regrade ([submission link](tbd))
+    * Optional: Homework 6 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9096325))
 * Assigned: Homework 9
 
 ### 12/10/26 - Types & Linting
