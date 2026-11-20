@@ -111,11 +111,10 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
     * Optional: Homework 5 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052673))
 
 ### 11/19/26 - Inheritance, Exceptions, & Debugging
-* Content (below) / Video
-    * [Exercise: Inheritance](<lectures/lecture08_inheritance.ipynb>)
-    * [Exercise: Exceptions](<lectures/lecture08_exceptions.ipynb>)
-    * [Debugging (group exercise)](<lectures/debugging/tax.py>)
-        * Exercise: [bmi.py](<lectures/debugging/bmi.py>)
+* Content (below) / [Video](https://uw.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=5691e28d-78ee-4378-914d-b4ce0137147c)
+    * [Exercise: Inheritance](<lectures/lecture08_inheritance.ipynb>) ([key](<lectures/lecture08_inheritance_key.ipynb>))
+    * [Exercise: Exceptions](<lectures/lecture08_exceptions.ipynb>) ([key](<lectures/lecture08_exceptions_key.ipynb>))
+    * [Debugging (group exercise)](<lectures/debugging/tax.py>) ([notebook](<lectures/lecture08_debugging_pt1.ipynb>))
     * No need to submit exercises today (just attendence)!
 * Links
     * [Python guide to inheritance](https://docs.python.org/3/tutorial/classes.html#inheritance)
@@ -126,6 +125,7 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
     * Optional: Homework 5 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9052673))
 * Assigned
     * Homework 8 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9085977))
+    * Optional: Homework 6 regrade ([submission link](tbd))
 
 ### 11/26/26 - Thanksgiving Break
 *No homework is due!*
