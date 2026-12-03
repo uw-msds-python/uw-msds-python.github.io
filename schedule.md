@@ -117,6 +117,7 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
     * [Debugging (group exercise)](<lectures/debugging/tax.py>) ([notebook](<lectures/lecture08_debugging_pt1.ipynb>))
     * No need to submit exercises today (just attendence)!
 * Links
+    * [pdb guide](https://docs.python.org/3/library/pdb.html)
     * [Python guide to inheritance](https://docs.python.org/3/tutorial/classes.html#inheritance)
     * [Python guide to errors](https://docs.python.org/3/tutorial/errors.html)
     * [Guide to pdb](https://docs.python.org/2/library/pdb.html)
@@ -132,16 +133,23 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
 
 ### 12/3/26 - Debugging ctd / Data Science with Python
 * Content / Video
+    * [Debugging exercise: BMI](<lectures/debugging/bmi.py>)
+    * [Exercise: Data Science With Python](<lectures/lecture09_data_science.ipynb>)
 * Links
+    * [pandas documentation](https://pandas.pydata.org/pandas-docs/stable/reference/frame.html)
+    * [matplotlib.pyplot documentation](https://matplotlib.org/stable/api/pyplot_summary.html)
+    * [numpy documentation](https://numpy.org/doc/stable/)
 * Due
     * Homework 8 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9085977))
-    * Optional: Homework 6 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9096325))
-* Assigned: Homework 9
+* Assigned
+    * Homework 9 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9154157))
+    * Optional: Homework 7 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9125594)) (due December 5, 4pm)
 
 ### 12/10/26 - Types & Linting
 * Content / Video
 * Links
-* Due: Homework 9
+* Due
+    * Homework 9 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9154157))
 * Assigned: Homework 10
 
 ### 12/17/26 - Finals week

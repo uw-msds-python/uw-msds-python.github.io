@@ -4,7 +4,6 @@ Calculate BMI based on height and weight for a list of patients.
 Can you find all of the bugs in this code? If you see the bug right away,
 you should STILL do the debugging to demonstrate the bug and practice
 debugging.
-    - Using print statement debugging?
     - Using the debugger?
 """
 
