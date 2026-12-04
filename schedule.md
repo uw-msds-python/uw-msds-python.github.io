@@ -134,7 +134,7 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
 ### 12/3/26 - Debugging ctd / Data Science with Python
 * Content / Video
     * [Debugging exercise: BMI](<lectures/debugging/bmi.py>)
-    * [Exercise: Data Science With Python](<lectures/lecture09_data_science.ipynb>)
+    * [Exercise: Data Science With Python](<lectures/lecture09_data_science.ipynb>) ([key]((<lectures/lecture09_data_science_key.ipynb>)))
 * Links
     * [pandas documentation](https://pandas.pydata.org/pandas-docs/stable/reference/frame.html)
     * [matplotlib.pyplot documentation](https://matplotlib.org/stable/api/pyplot_summary.html)
