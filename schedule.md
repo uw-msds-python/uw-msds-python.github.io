@@ -147,10 +147,29 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
 
 ### 12/10/26 - Types & Linting
 * Content / Video
+    * [Slides: Types & Linting](https://docs.google.com/presentation/d/1hZXwtZ-IuyldGxQATPUrAg2HGex9V2McIOaL80Gb_io/) (example: [utils.py](<lectures/typing/utils.py), [main.py](<lectures/typing/main.py>))
+        * [Exercise 1: adding types to this file](<lectures/csv_parser.py>)
+        * [Exercise 2: fix style in this repo](https://github.com/UWDATA515/style_documentation_example)
+    * [Bonus: Comprehensions](<lectures/lecture10_comprehensions.ipynb>)
+    * [Course evaluations](https://urldefense.com/v3/__https://uw.iasystem.org/survey/329776__;!!K-Hz7m0Vt54!hx_Ui393b3ODrZ5ntCkuGcwMd7pQoa-Guq_JUTVnl4q6fozB37SL4yfYU0TPWF2ADsTSJaoICRurvNrf$)
+    * Nothing to submit
 * Links
+    * [Typing cheat sheet](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html)
+        * Specifically the [when you're puzzled section](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html#when-you-re-puzzled-or-when-things-are-complicated)
+    * Style checker: [ruff](https://docs.astral.sh/ruff/)
+    * Autotype tools
+        * [autotyping](https://pypi.org/project/autotyping/)
+        * [auto-type-annotate](https://pypi.org/project/auto-type-annotate/)
+        * [MonkeyType](https://pypi.org/project/MonkeyType/)
 * Due
     * Homework 9 (on GitLab) ([submission link](https://www.gradescope.com/courses/1401685/assignments/9154157))
-* Assigned: Homework 10
+    * [Course evaluations](https://urldefense.com/v3/__https://uw.iasystem.org/survey/329776__;!!K-Hz7m0Vt54!hx_Ui393b3ODrZ5ntCkuGcwMd7pQoa-Guq_JUTVnl4q6fozB37SL4yfYU0TPWF2ADsTSJaoICRurvNrf$) (due December 14)
+* Assigned
+    * Homework 10 ([submission link](https://www.gradescope.com/courses/1401685/assignments/9173772))
+    * Optional: Homework 8 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9172789)) (due December 17, 4pm)
 
 ### 12/17/26 - Finals week
-* Due: Homework 10
+* Due
+    * Homework 10 ([submission link](https://www.gradescope.com/courses/1401685/assignments/9173772))
+    * Optional: Homework 8 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9172789)) (due December 17, 4pm)
+    * Optional: Homework 9 regrade (once it is graded) (due December 17, 4pm)
