@@ -132,7 +132,7 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
 *No homework is due!*
 
 ### 12/3/26 - Debugging ctd / Data Science with Python
-* Content / Video
+* Content / [Video](https://uw.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=5691e28d-78ee-4378-914d-b4ce0137147c)
     * [Debugging exercise: BMI](<lectures/debugging/bmi.py>)
     * [Exercise: Data Science With Python](<lectures/lecture09_data_science.ipynb>) ([key]((<lectures/lecture09_data_science_key.ipynb>)))
 * Links
@@ -146,11 +146,11 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
     * Optional: Homework 7 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9125594)) (due December 5, 4pm)
 
 ### 12/10/26 - Types & Linting
-* Content / Video
+* Content / [Video](https://uw.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=5691e28d-78ee-4378-914d-b4ce0137147c)
     * [Slides: Types & Linting](https://docs.google.com/presentation/d/1hZXwtZ-IuyldGxQATPUrAg2HGex9V2McIOaL80Gb_io/) (example: [utils.py](<lectures/typing/utils.py>), [main.py](<lectures/typing/main.py>))
         * [Exercise 1: adding types to this file](<lectures/csv_parser.py>)
         * [Exercise 2: fix style in this repo](https://github.com/UWDATA515/style_documentation_example)
-    * [Bonus: Comprehensions](<lectures/lecture10_comprehensions.ipynb>)
+    * [Bonus: Comprehensions](<lectures/lecture10_comprehensions.ipynb>) ([key](<lectures/lecture10_comprehensions_key.ipynb>))
     * [Course evaluations](https://urldefense.com/v3/__https://uw.iasystem.org/survey/329776__;!!K-Hz7m0Vt54!hx_Ui393b3ODrZ5ntCkuGcwMd7pQoa-Guq_JUTVnl4q6fozB37SL4yfYU0TPWF2ADsTSJaoICRurvNrf$)
     * Nothing to submit
 * Links
@@ -170,6 +170,6 @@ Lecture materials (slides, keys, & notes) and recordings will be posted by midni
 
 ### 12/17/26 - Finals week
 * Due
-    * Homework 10 ([submission link](https://www.gradescope.com/courses/1401685/assignments/9173772))
+    * Homework 10 ([submission link](https://www.gradescope.com/courses/1401685/assignments/9173772)) (note: no regrade available due to end of quarter)
     * Optional: Homework 8 regrade ([submission link](https://www.gradescope.com/courses/1401685/assignments/9172789)) (due December 17, 4pm)
     * Optional: Homework 9 regrade (once it is graded) (due December 17, 4pm)
